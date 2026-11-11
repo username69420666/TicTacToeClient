@@ -7,26 +7,26 @@ using System.Text;
 public class NetworkClient : MonoBehaviour
 {
     NetworkDriver networkDriver;
-    NetworkConnection networkConnection;
+    NetworkConnection serverNetworkConnection;
     NetworkPipeline reliableAndInOrderPipeline;
     NetworkPipeline nonReliableNotInOrderedPipeline;
     const ushort NetworkPort = 9001;
-    const string IPAddress = "192.168.2.20";
+    const string IPAddress = "10.8.64.241";
 
     void Start()
     {
         networkDriver = NetworkDriver.Create();
         reliableAndInOrderPipeline = networkDriver.CreatePipeline(typeof(FragmentationPipelineStage), typeof(ReliableSequencedPipelineStage));
         nonReliableNotInOrderedPipeline = networkDriver.CreatePipeline(typeof(FragmentationPipelineStage));
-        networkConnection = default(NetworkConnection);
+        serverNetworkConnection = default(NetworkConnection);
         NetworkEndpoint endpoint = NetworkEndpoint.Parse(IPAddress, NetworkPort, NetworkFamily.Ipv4);
-        networkConnection = networkDriver.Connect(endpoint);
+        serverNetworkConnection = networkDriver.Connect(endpoint);
     }
 
     public void OnDestroy()
     {
-        networkConnection.Disconnect(networkDriver);
-        networkConnection = default(NetworkConnection);
+        serverNetworkConnection.Disconnect(networkDriver);
+        serverNetworkConnection = default(NetworkConnection);
         networkDriver.Dispose();
     }
 
@@ -43,7 +43,7 @@ public class NetworkClient : MonoBehaviour
 
         #region Check for client to server connection
 
-        if (!networkConnection.IsCreated)
+        if (!serverNetworkConnection.IsCreated)
         {
             Debug.Log("Client is unable to connect to server");
             return;
@@ -80,7 +80,7 @@ public class NetworkClient : MonoBehaviour
                     break;
                 case NetworkEvent.Type.Disconnect:
                     Debug.Log("Client has disconnected from server");
-                    networkConnection = default(NetworkConnection);
+                    serverNetworkConnection = default(NetworkConnection);
                     break;
             }
         }
@@ -90,7 +90,7 @@ public class NetworkClient : MonoBehaviour
 
     private bool PopNetworkEventAndCheckForData(out NetworkEvent.Type networkEventType, out DataStreamReader streamReader, out NetworkPipeline pipelineUsedToSendEvent)
     {
-        networkEventType = networkConnection.PopEvent(networkDriver, out streamReader, out pipelineUsedToSendEvent);
+        networkEventType = serverNetworkConnection.PopEvent(networkDriver, out streamReader, out pipelineUsedToSendEvent);
 
         if (networkEventType == NetworkEvent.Type.Empty)
             return false;
@@ -108,7 +108,7 @@ public class NetworkClient : MonoBehaviour
         NativeArray<byte> buffer = new NativeArray<byte>(msgAsByteArray, Allocator.Persistent);
 
         DataStreamWriter streamWriter;
-        networkDriver.BeginSend(reliableAndInOrderPipeline, networkConnection, out streamWriter);
+        networkDriver.BeginSend(reliableAndInOrderPipeline, serverNetworkConnection, out streamWriter);
         streamWriter.WriteInt(buffer.Length);
         streamWriter.WriteBytes(buffer);
         networkDriver.EndSend(streamWriter);
