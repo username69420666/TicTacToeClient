@@ -614,14 +614,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 119904500}
+      - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 1991175871}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 5
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -676,7 +676,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 143915889}
   winConText0_1: {fileID: 545270985}
@@ -1314,14 +1314,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 155789314}
+      - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 545270985}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 4
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -1376,7 +1376,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 2114900915}
@@ -2415,11 +2415,11 @@ MonoBehaviour:
       - m_Target: {fileID: 563711931}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 1442083860}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -2474,7 +2474,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 35458764}
@@ -2841,11 +2841,11 @@ MonoBehaviour:
       - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 143915889}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 3
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -2900,7 +2900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 741435004}
@@ -3131,14 +3131,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 615164426}
+      - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 891784026}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 7
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -3193,7 +3193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 741435004}
   winConText0_1: {fileID: 2114900915}
@@ -4931,14 +4931,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 983377066}
+      - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 2114900915}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 8
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -4993,7 +4993,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 741435004}
   winConText0_1: {fileID: 891784026}
@@ -5638,11 +5638,11 @@ MonoBehaviour:
       - m_Target: {fileID: 1110157248}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 35458764}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -5697,7 +5697,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 1442083860}
@@ -7377,10 +7377,10 @@ MonoBehaviour:
       - m_Target: {fileID: 1410457259}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 1268297235}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -7436,7 +7436,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1442083860}
   winConText0_1: {fileID: 35458764}
@@ -9801,14 +9801,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2145048410}
+      - m_Target: {fileID: 593164407}
         m_TargetAssemblyTypeName: TicTacBehavior, Assembly-CSharp
         m_MethodName: ButtonPress
-        m_Mode: 2
+        m_Mode: 3
         m_Arguments:
-          m_ObjectArgument: {fileID: 741435004}
-          m_ObjectArgumentAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-          m_IntArgument: 0
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 6
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -9863,7 +9863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
-  client: {fileID: 0}
+  client: {fileID: 368593473}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 143915889}

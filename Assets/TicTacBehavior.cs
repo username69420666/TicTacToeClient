@@ -18,34 +18,30 @@ public class TicTacBehavior : MonoBehaviour
     [SerializeField] TMP_Text winConText3_0;
     [SerializeField] TMP_Text winConText3_1;
 
-    public void ButtonPress(TMP_Text buttonText)
+    public void ButtonPress(int buttonNo)
     {
-        if (!globals.win && buttonText.text == "")
+        int storedButtonNo = buttonNo;
+        string textToChange = globals.BoardButtons[storedButtonNo].text;
+
+        if (!globals.win && textToChange == "")
         {
             if (!globals.turn)
-                buttonText.text = "X";
+                textToChange = "X";
             else
-                buttonText.text = "O";
+                textToChange = "O";
             
-            SendButtonMessage(buttonText);
+            client.SendMessageToServer($"PlaySquare,{globals.roomCode},{storedButtonNo}");
 
             globals.turn = !globals.turn;
 
-            if (winConText0_0.text == buttonText.text && winConText0_1.text == buttonText.text
-                || winConText1_0.text == buttonText.text && winConText1_1.text == buttonText.text
-                || winConText2_0.text == buttonText.text && winConText2_1.text == buttonText.text
-                || winConText3_0.text == buttonText.text && winConText3_1.text == buttonText.text)
+            if (winConText0_0.text == textToChange && winConText0_1.text == textToChange
+                || winConText1_0.text == textToChange && winConText1_1.text == textToChange
+                || winConText2_0.text == textToChange && winConText2_1.text == textToChange
+                || winConText3_0.text == textToChange && winConText3_1.text == textToChange)
             {
                 Debug.Log("Win!");
                 globals.win = true;
             }
         }
-    }
-
-    public void SendButtonMessage(TMP_Text buttonToCompare)
-    {
-        for (int i = 0; i < globals.BoardButtons.Length; i++)
-            if (buttonToCompare == globals.BoardButtons[i])
-                client.SendMessageToServer($"PlaySquare,{globals.roomCode},{i}");
     }
 }
