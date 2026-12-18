@@ -92,18 +92,19 @@ public class LoginState : MonoBehaviour
         WaitMenu.SetActive(false);
         GameMenu.SetActive(false);
         RoomMenu.SetActive(true);
+
+        GameCleanup();
     }
 
     public void GameStart()
     {
-        GameCleanup();
-
         WaitMenu.SetActive(false);
         GameMenu.SetActive(true);
     }
 
     void GameCleanup()
     {
+        globals.turnStatusText.text = "Opponent's Turn";
         for (int i = 0; i < globals.BoardButtons.Length; i++)
         {
             globals.BoardButtons[i].text = "";
@@ -111,12 +112,14 @@ public class LoginState : MonoBehaviour
         globals.win = false;
         globals.turn = false;
     }
-    public void ChangeSquare(int squareToChange)
+    public void ChangeSquare(int squareToChange, string squareChangeText)
     {
-        if (!globals.turn)
-            globals.BoardButtons[squareToChange].text = "X";
-        else
-            globals.BoardButtons[squareToChange].text = "O";
-        globals.turn = !globals.turn;
+        globals.BoardButtons[squareToChange].text = squareChangeText;
+        globals.BoardButtonBehaviors[squareToChange].CheckWin(squareChangeText);
+    }
+    public void YourTurn()
+    {
+        globals.turnStatusText.text = "Your Turn";
+        globals.turn = true;
     }
 }

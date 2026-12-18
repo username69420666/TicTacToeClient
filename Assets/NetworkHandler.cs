@@ -32,7 +32,11 @@ public class NetworkHandler : MonoBehaviour
                 break;
             case "ChangeSquare":
                 int squareToChange = int.Parse(msgArray[1]);
-                loginState.ChangeSquare(squareToChange);
+                string squareChangeText = msgArray[2];
+                loginState.ChangeSquare(squareToChange, squareChangeText);
+                break;
+            case "YourTurn":
+                loginState.YourTurn();
                 break;
         }
     }
