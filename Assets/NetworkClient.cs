@@ -11,7 +11,9 @@ public class NetworkClient : MonoBehaviour
     NetworkPipeline reliableAndInOrderPipeline;
     NetworkPipeline nonReliableNotInOrderedPipeline;
     const ushort NetworkPort = 9001;
-    const string IPAddress = "10.8.64.241";
+    const string IPAddress = "10.0.0.70";
+
+    [SerializeField] NetworkHandler networkHandler;
 
     void Start()
     {
@@ -99,7 +101,8 @@ public class NetworkClient : MonoBehaviour
 
     private void ProcessReceivedMsg(string msg)
     {
-        Debug.Log("Msg received = " + msg);
+        networkHandler.Handle(msg);
+        //Debug.Log("Msg received = " + msg);
     }
 
     public void SendMessageToServer(string msg)
