@@ -31,8 +31,8 @@ public class NetworkHandler : MonoBehaviour
                 // Display current message on display text
                 break;
             case "ChangeSquare":
-                Debug.Log("Do Something");
-                // Execute turn for opponent
+                int squareToChange = int.Parse(msgArray[1]);
+                loginState.ChangeSquare(squareToChange);
                 break;
         }
     }

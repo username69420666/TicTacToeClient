@@ -25,8 +25,6 @@ public class LoginState : MonoBehaviour
 
     [SerializeField] NetworkClient client;
 
-    [SerializeField] TMP_Text[] BoardButtons;
-
     public void LoginButtonPressed()
     {
         string userName = loginUserInput.text;
@@ -94,23 +92,31 @@ public class LoginState : MonoBehaviour
         WaitMenu.SetActive(false);
         GameMenu.SetActive(false);
         RoomMenu.SetActive(true);
-
-        GameCleanup();
     }
 
     public void GameStart()
     {
+        GameCleanup();
+
         WaitMenu.SetActive(false);
         GameMenu.SetActive(true);
     }
 
     void GameCleanup()
     {
-        for (int i = 0; i < BoardButtons.Length; i++)
+        for (int i = 0; i < globals.BoardButtons.Length; i++)
         {
-            BoardButtons[i].text = "";
+            globals.BoardButtons[i].text = "";
         }
         globals.win = false;
         globals.turn = false;
+    }
+    public void ChangeSquare(int squareToChange)
+    {
+        if (!globals.turn)
+            globals.BoardButtons[squareToChange].text = "X";
+        else
+            globals.BoardButtons[squareToChange].text = "O";
+        globals.turn = !globals.turn;
     }
 }

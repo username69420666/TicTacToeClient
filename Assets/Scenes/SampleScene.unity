@@ -676,6 +676,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 143915889}
   winConText0_1: {fileID: 545270985}
@@ -1375,6 +1376,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 2114900915}
@@ -2472,6 +2474,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 35458764}
@@ -2897,6 +2900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 741435004}
@@ -3043,16 +3047,6 @@ MonoBehaviour:
   roomCodeInput: {fileID: 1290716894}
   roomCodeText: {fileID: 30070658}
   client: {fileID: 368593473}
-  BoardButtons:
-  - {fileID: 1268297235}
-  - {fileID: 1442083860}
-  - {fileID: 35458764}
-  - {fileID: 143915889}
-  - {fileID: 545270985}
-  - {fileID: 1991175871}
-  - {fileID: 741435004}
-  - {fileID: 891784026}
-  - {fileID: 2114900915}
 --- !u!1 &615164421
 GameObject:
   m_ObjectHideFlags: 0
@@ -3199,6 +3193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 741435004}
   winConText0_1: {fileID: 2114900915}
@@ -3266,6 +3261,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75b0e8a842afc4c459365451d50cea3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GlobalVars
+  BoardButtons:
+  - {fileID: 1268297235}
+  - {fileID: 1442083860}
+  - {fileID: 35458764}
+  - {fileID: 143915889}
+  - {fileID: 545270985}
+  - {fileID: 1991175871}
+  - {fileID: 741435004}
+  - {fileID: 891784026}
+  - {fileID: 2114900915}
   turn: 0
   win: 0
   roomCode: 
@@ -4988,6 +4993,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 741435004}
   winConText0_1: {fileID: 891784026}
@@ -5691,6 +5697,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 1442083860}
@@ -7429,6 +7436,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1442083860}
   winConText0_1: {fileID: 35458764}
@@ -9855,6 +9863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ea69f800e81de748b1b61f271d5c14d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacBehavior
+  client: {fileID: 0}
   globals: {fileID: 616999748}
   winConText0_0: {fileID: 1268297235}
   winConText0_1: {fileID: 143915889}
