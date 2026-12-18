@@ -2,14 +2,37 @@ using UnityEngine;
 
 public class NetworkHandler : MonoBehaviour
 {
+    [SerializeField] LoginState loginState;
     public void Handle(string msg)
     {
         string[] msgArray = msg.Split(',');
 
         switch (msgArray[0])
         {
-            case "Room":
+            case "CreateAccountSuccess":
+                loginState.CreationSuccess();
+                break;
+            case "CreateAccountFailure":
+                loginState.CreationFailure();
+                break;
+
+            case "LoginSuccess":
+                loginState.LoginSucess();
+                break;
+            case "LoginFailure":
+                loginState.LoginFailure();
+                break;
+
+            case "StartGame":
+                loginState.GameStart();
+                break;
+            case "DisplayMesage":
                 Debug.Log("Do Something");
+                // Display current message on display text
+                break;
+            case "ChangeSquare":
+                Debug.Log("Do Something");
+                // Execute turn for opponent
                 break;
         }
     }
