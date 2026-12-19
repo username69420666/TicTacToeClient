@@ -38,6 +38,18 @@ public class NetworkHandler : MonoBehaviour
             case "YourTurn":
                 loginState.YourTurn();
                 break;
+            case "Spectate":
+                loginState.Spectate();
+                break;
+            case "LobbyLeft":
+                loginState.LeaveLobby();
+                break;
+            case "SyncRequest":
+                loginState.SendSyncState();
+                break;
+            case "Sync":
+                loginState.Synchronize(msgArray);
+                break;
         }
     }
 }

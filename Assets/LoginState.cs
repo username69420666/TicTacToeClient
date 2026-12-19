@@ -88,18 +88,21 @@ public class LoginState : MonoBehaviour
     }
     public void RoomBackButton()
     {
-        client.SendMessageToServer($"LeaveRoom,{globals.roomCode}");
-        WaitMenu.SetActive(false);
-        GameMenu.SetActive(false);
-        RoomMenu.SetActive(true);
-
-        GameCleanup();
+        LeaveLobby();
     }
 
     public void GameStart()
     {
+        GameCleanup();
         WaitMenu.SetActive(false);
         GameMenu.SetActive(true);
+    }
+    public void LeaveLobby()
+    {
+        client.SendMessageToServer($"LeaveRoom,{globals.roomCode}");
+        WaitMenu.SetActive(false);
+        GameMenu.SetActive(false);
+        RoomMenu.SetActive(true);
     }
 
     void GameCleanup()
@@ -121,5 +124,27 @@ public class LoginState : MonoBehaviour
     {
         globals.turnStatusText.text = "Your Turn";
         globals.turn = true;
+    }
+    public void Spectate()
+    {
+        globals.turnStatusText.text = "Spectating..";
+    }
+
+    public void SendSyncState()
+    {
+        client.SendMessageToServer($"SentSyncState,{globals.roomCode},{globals.BoardButtons[0].text},{globals.BoardButtons[1].text},{globals.BoardButtons[2].text},{globals.BoardButtons[3].text},{globals.BoardButtons[4].text},{globals.BoardButtons[5].text},{globals.BoardButtons[6].text},{globals.BoardButtons[7].text},{globals.BoardButtons[8].text}");
+    }
+
+    public void Synchronize(string[] buttonTexts)
+    {
+        globals.BoardButtons[0].text = buttonTexts[1];
+        globals.BoardButtons[1].text = buttonTexts[2];
+        globals.BoardButtons[2].text = buttonTexts[3];
+        globals.BoardButtons[3].text = buttonTexts[4];
+        globals.BoardButtons[4].text = buttonTexts[5];
+        globals.BoardButtons[5].text = buttonTexts[6];
+        globals.BoardButtons[6].text = buttonTexts[7];
+        globals.BoardButtons[7].text = buttonTexts[8];
+        globals.BoardButtons[8].text = buttonTexts[9];
     }
 }
