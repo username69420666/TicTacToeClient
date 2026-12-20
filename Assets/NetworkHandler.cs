@@ -26,10 +26,6 @@ public class NetworkHandler : MonoBehaviour
             case "StartGame":
                 loginState.GameStart();
                 break;
-            case "DisplayMesage":
-                Debug.Log("Do Something");
-                // Display current message on display text
-                break;
             case "ChangeSquare":
                 int squareToChange = int.Parse(msgArray[1]);
                 string squareChangeText = msgArray[2];
@@ -49,6 +45,12 @@ public class NetworkHandler : MonoBehaviour
                 break;
             case "Sync":
                 loginState.Synchronize(msgArray);
+                break;
+            case "DisplayP1Mesage":
+                loginState.P1Message(msgArray[1]);
+                break;
+            case "DisplayP2Mesage":
+                loginState.P2Message(msgArray[1]);
                 break;
         }
     }

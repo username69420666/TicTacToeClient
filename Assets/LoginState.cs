@@ -23,6 +23,11 @@ public class LoginState : MonoBehaviour
     [SerializeField] TMP_InputField roomCodeInput;
     [SerializeField] TMP_Text roomCodeText;
 
+    [SerializeField] TMP_Text p1MessageText;
+    [SerializeField] TMP_Text p2MessageText;
+    [SerializeField] TMP_InputField messageTextInput;
+    [SerializeField] GameObject chatInputFieldHider;
+
     [SerializeField] NetworkClient client;
 
     public void LoginButtonPressed()
@@ -114,6 +119,9 @@ public class LoginState : MonoBehaviour
         }
         globals.win = false;
         globals.turn = false;
+        p1MessageText.text = "";
+        p2MessageText.text = "";
+        chatInputFieldHider.SetActive(true);
     }
     public void ChangeSquare(int squareToChange, string squareChangeText)
     {
@@ -128,6 +136,7 @@ public class LoginState : MonoBehaviour
     public void Spectate()
     {
         globals.turnStatusText.text = "Spectating..";
+        chatInputFieldHider.SetActive(false);
     }
 
     public void SendSyncState()
@@ -146,5 +155,18 @@ public class LoginState : MonoBehaviour
         globals.BoardButtons[6].text = buttonTexts[7];
         globals.BoardButtons[7].text = buttonTexts[8];
         globals.BoardButtons[8].text = buttonTexts[9];
+    }
+
+    public void P1Message(string messageContent)
+    {
+        p1MessageText.text = messageContent;
+    }
+    public void P2Message(string messageContent)
+    {
+        p2MessageText.text = messageContent;
+    }
+    public void SendMessageToDisplay()
+    {
+        client.SendMessageToServer($"SendMessage,{globals.roomCode},{messageTextInput.text}");
     }
 }
